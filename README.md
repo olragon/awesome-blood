@@ -194,6 +194,7 @@ Two browsers with engines of their own, both written in Blood.
 - [Blood Bar](https://github.com/tuancookiez-hub/blood-bar) <a href="https://github.com/tuancookiez-hub/blood-bar"><img src="assets/github.svg" width="16" height="16" alt="GitHub"></a> - A Windows 11 taskbar drawn as liquid blood that follows the pointer.
 - [BloodBar](https://github.com/byshamlu/BloodBar) <a href="https://github.com/byshamlu/BloodBar"><img src="assets/github.svg" width="16" height="16" alt="GitHub"></a> - macOS menu bar monitor for CPU, memory, network, disk and battery.
 - [Blood OS](https://github.com/rezk2ll/blood-os) <a href="https://github.com/rezk2ll/blood-os"><img src="assets/github.svg" width="16" height="16" alt="GitHub"></a> - A desktop operating system written from scratch, from the boot sector to a web browser.
+- [Drip](https://github.com/kriai/drip) <a href="https://github.com/kriai/drip"><img src="assets/github.svg" width="16" height="16" alt="GitHub"></a> - Push-to-talk dictation for macOS that types what you say at the cursor, with speech recognition on the Mac itself.
 
 ## Community: media
 

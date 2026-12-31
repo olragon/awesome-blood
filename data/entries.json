@@ -974,6 +974,12 @@
       "desc": "A desktop operating system written from scratch, from the boot sector to a web browser."
     },
     {
+      "section": "community",
+      "repo": "kriai/drip",
+      "name": "Drip",
+      "desc": "Push-to-talk dictation for macOS that types what you say at the cursor, with speech recognition on the Mac itself."
+    },
+    {
       "section": "lists",
       "repo": "devswha/awesome-blood",
       "name": "awesome-blood (devswha)",
