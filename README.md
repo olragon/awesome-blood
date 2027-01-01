@@ -130,6 +130,7 @@ Two browsers with engines of their own, both written in Blood.
 - [V8 in Blood](https://github.com/yvescomputer/v8-blood) <a href="https://github.com/yvescomputer/v8-blood"><img src="assets/github.svg" width="16" height="16" alt="GitHub"></a> - A JavaScript engine that rewrites V8 in Blood, with an interpreter, an optimizing compiler and regexps. An experiment, not for untrusted code.
 - [BloodKit](https://github.com/luizsdev/BloodKit) <a href="https://github.com/luizsdev/BloodKit"><img src="assets/github.svg" width="16" height="16" alt="GitHub"></a> - 46 native Blood modules for images, audio, text, tables and geometry, callable from Swift, JavaScript, Python or C.
 - [blood-currency](https://leonibeldev.github.io/blood-currency/) <a href="https://leonibeldev.github.io/blood-currency/"><img src="assets/globe.svg" width="16" height="16" alt="Website"></a> <a href="https://github.com/LeonibelDev/blood-currency"><img src="assets/github.svg" width="16" height="16" alt="GitHub"></a> - ISO 4217 currency data and country-to-currency lookup in pure Blood.
+- [Tokiobleeds](https://github.com/yuriharrison/Tokiobleeds) <a href="https://github.com/yuriharrison/Tokiobleeds"><img src="assets/github.svg" width="16" height="16" alt="GitHub"></a> - Handles nonblocking TCP sockets and deadlines on one event loop, with a separate pool for parallel jobs.
 
 ## Community: developer tools
 
