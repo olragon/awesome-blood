@@ -985,6 +985,12 @@
       "section": "lists",
       "repo": "iambsp/awesome-blood",
       "desc": "Another list of projects built with Blood, each entry checked against its own repository."
+    },
+    {
+      "section": "c-libs",
+      "repo": "yuriharrison/Tokiobleeds",
+      "name": "Tokiobleeds",
+      "desc": "Handles nonblocking TCP sockets and deadlines on one event loop, with a separate pool for parallel jobs."
     }
   ]
 }
