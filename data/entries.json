@@ -884,6 +884,12 @@
       "desc": "Rewrites of parts of FFmpeg, jq, grep and an HTTP server, each measured against the original."
     },
     {
+      "section": "c-dev",
+      "repo": "Archee-Studio/cadaver",
+      "name": "Cadaver",
+      "desc": "Headless CAD CLI for agents that reads, edits, converts and renders DWG and DXF files."
+    },
+    {
       "section": "c-ai",
       "repo": "DarkeTech/hemostat",
       "name": "hemostat",

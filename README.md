@@ -155,6 +155,7 @@ Two browsers with engines of their own, both written in Blood.
 - [omarchy-blood](https://ob.skelett.ai/) <a href="https://ob.skelett.ai/"><img src="assets/globe.svg" width="16" height="16" alt="Website"></a> <a href="https://github.com/klownDEV/omarchy-blood"><img src="assets/github.svg" width="16" height="16" alt="GitHub"></a> - CLI, desktop app and bar widgets that check an Omarchy desktop for shortcut conflicts, CPU spikes and package problems.
 - [Octopus](https://github.com/cinderflaer/octopus) <a href="https://github.com/cinderflaer/octopus"><img src="assets/github.svg" width="16" height="16" alt="GitHub"></a> - A low-memory runtime for Gecko browsers: an allocator, a memory reaper, a preload cache and an MCP server for browser use.
 - [Blood experiments](https://github.com/Matthew-Eucaristo/blood-experiments) <a href="https://github.com/Matthew-Eucaristo/blood-experiments"><img src="assets/github.svg" width="16" height="16" alt="GitHub"></a> - Rewrites of parts of FFmpeg, jq, grep and an HTTP server, each measured against the original.
+- [Cadaver](https://github.com/Archee-Studio/cadaver) <a href="https://github.com/Archee-Studio/cadaver"><img src="assets/github.svg" width="16" height="16" alt="GitHub"></a> - Headless CAD CLI for agents that reads, edits, converts and renders DWG and DXF files.
 
 ## Community: data and databases
 
