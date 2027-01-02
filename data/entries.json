@@ -381,6 +381,13 @@
     },
     {
       "section": "c-dev",
+      "repo": "0motionguy/coldblood",
+      "name": "Coldblood",
+      "site": "https://coldblood.dev",
+      "desc": "Turns web pages, PDFs and Office files into Markdown and crawls websites; its engines are Blood, built to WebAssembly."
+    },
+    {
+      "section": "c-dev",
       "repo": "arxhr007/blood-bank",
       "name": "blood-bank",
       "site": "https://arxhr007.github.io/blood-bank/",
